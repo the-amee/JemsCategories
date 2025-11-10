@@ -1,0 +1,19 @@
+﻿/* src/app/globals.css */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Your custom color scheme */
+:root {
+  --rsps-blue: #274b66;
+  --rsps-chocolatey: #E97423;
+  --rsps-white: #FFF;
+  --rsps-offwhite: #F5F6F5;
+  --rsps-black: #000000;
+}
+
+/* Basic body styles */
+body {
+  background-color: #F5F6F5;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+}
